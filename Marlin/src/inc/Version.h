@@ -25,7 +25,7 @@
  * Release version. Leave the Marlin version or apply a custom scheme.
  */
 #ifndef SHORT_BUILD_VERSION
-  #define SHORT_BUILD_VERSION "v2.1.x Krasnaya 7"
+  #define SHORT_BUILD_VERSION "v2.1.x Krasnaya 7 - CacomixtlePad"
 #endif
 
 /**
@@ -82,7 +82,7 @@
  * providing the source code to your customers.)
  */
 #ifndef SOURCE_CODE_URL
-  #define SOURCE_CODE_URL "https://github.com/navaismo/Marlin_bugfix_2.1_E3V3SE"
+  #define SOURCE_CODE_URL "https://github.com/mspica72/Marlin_bugfix_2.1_E3V3SE_MS"
 #endif
 
 /**
