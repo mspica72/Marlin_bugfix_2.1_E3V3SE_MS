@@ -3990,7 +3990,7 @@ void Goto_MainMenu()
   {
     #if ENABLED(OCTOPRINT_PLUGIN)
       if (serial_connection_active)
-        DWIN_Draw_String(false, false, DWIN_FONT_HEAD, Color_White, Color_Bg_Blue, 0, 4, F(" ~(o.O)~ OctoPrint Connected"));
+        DWIN_Draw_String(false, false, DWIN_FONT_HEAD, Color_White, Color_Bg_Blue, 0, 4, F(" CacomixtlePad Connesso..."));
       else
         DWIN_ICON_Show(HMI_flag.language, LANGUAGE_Main, TITLE_X, TITLE_Y); // Rock j
     #else
