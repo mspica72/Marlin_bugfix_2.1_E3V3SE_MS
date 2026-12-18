@@ -25,7 +25,7 @@
  * Release version. Leave the Marlin version or apply a custom scheme.
  */
 #ifndef SHORT_BUILD_VERSION
-  #define SHORT_BUILD_VERSION "v2.1.x Krasnaya 7 - CacomixtlePad"
+  #define SHORT_BUILD_VERSION "v2.1.x CacomixtlePad"
 #endif
 
 /**
@@ -97,7 +97,7 @@
    * documentation about a specific Marlin release. Displayed in the Info Menu.
    */
 #ifndef WEBSITE_URL
-  #define WEBSITE_URL "https://github.com/navaismo"
+  #define WEBSITE_URL "https://github.com/mspica72"
 #endif
 
 /**
